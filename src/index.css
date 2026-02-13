@@ -1,0 +1,14 @@
+[data-bs-theme="dark"] table thead{
+    border: 1px solid #626161!important;
+}
+
+[data-bs-theme="dark"] table th{
+    background-color: #212529!important;
+    color: #fff!important;
+    border-color: #626161!important;
+}
+
+[data-bs-theme="dark"] #root #loader{
+    background-color: #212529!important;
+    color: #fff!important;
+}

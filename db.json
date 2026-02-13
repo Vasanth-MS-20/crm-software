@@ -1,0 +1,199 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "clerkUserId": "",
+      "fullName": "Admin User",
+      "email": "admin@crm.com",
+      "role": "ADMIN",
+      "permissions": [
+        "dashboard:manage",
+        "user:manage",
+        "customer:manage",
+        "lead:manage",
+        "task:manage",
+        "sales:manage",
+        "report:manage",
+        "settings:manage"
+      ],
+      "createdAt": "2026-01-01"
+    },
+    {
+      "id": 2,
+      "clerkUserId": "",
+      "fullName": "Ravi Manager",
+      "email": "manager@crm.com",
+      "role": "MANAGER",
+      "permissions": [
+        "dashboard:manage",
+        "customer:manage",
+        "lead:manage",
+        "task:manage",
+        "sales:manage",
+        "report:read"
+      ],
+      "createdAt": "2026-01-05"
+    },
+    {
+      "id": 3,
+      "clerkUserId": "",
+      "fullName": "Arun Sales",
+      "email": "sales@crm.com",
+      "role": "SALES",
+      "permissions": [
+        "dashboard:read",
+        "lead:create:own",
+        "lead:read:own",
+        "lead:update:own",
+        "customer:create:own",
+        "customer:read:own",
+        "customer:update:own",
+        "task:create:own",
+        "task:read:own",
+        "task:update:own",
+        "sales:read:own",
+        "sales:update:own"
+      ],
+      "createdAt": "2026-01-10"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "ABC Pvt Ltd",
+      "email": "contact@abc.com",
+      "phone": "9876543210",
+      "company": "ABC Pvt Ltd",
+      "address": "Chennai",
+      "notes": "High value client",
+      "assignedTo": 3
+    },
+    {
+      "id": 2,
+      "name": "XYZ Solutions",
+      "email": "info@xyz.com",
+      "phone": "9123456789",
+      "company": "XYZ Solutions",
+      "address": "Bangalore",
+      "notes": "Follow-up pending",
+      "assignedTo": 3
+    },
+    {
+      "id": 3,
+      "name": "Delta Corp",
+      "email": "hello@delta.com",
+      "phone": "9988776655",
+      "company": "Delta Corp",
+      "address": "Hyderabad",
+      "notes": "Cold customer",
+      "assignedTo": 3
+    },
+    {
+      "id": 4,
+      "name": "ABC Solutions",
+      "email": "info@abc.com",
+      "phone": "9123456789",
+      "company": "ABC Solutions",
+      "address": "Bangalore",
+      "notes": "Follow-up pending",
+      "assignedTo": 4
+    }
+  ],
+  "leads": [
+    {
+      "id": 1,
+      "name": "Ramesh",
+      "contactInfo": "ramesh@gmail.com",
+      "source": "Web",
+      "status": "NEW",
+      "assignedTo": 3
+    },
+    {
+      "id": 2,
+      "name": "Suresh",
+      "contactInfo": "suresh@gmail.com",
+      "source": "Referral",
+      "status": "CONTACTED",
+      "assignedTo": 3
+    },
+    {
+      "id": 3,
+      "name": "Vijay",
+      "contactInfo": "vijay@gmail.com",
+      "source": "Ads",
+      "status": "QUALIFIED",
+      "assignedTo": 2
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Call customer",
+      "description": "Discuss pricing",
+      "dueDate": "2026-02-15",
+      "priority": "HIGH",
+      "status": "OPEN",
+      "assignedTo": 3
+    },
+    {
+      "id": 2,
+      "title": "Send proposal",
+      "description": "Send proposal PDF",
+      "dueDate": "2026-02-18",
+      "priority": "MEDIUM",
+      "status": "IN_PROGRESS",
+      "assignedTo": 3
+    },
+    {
+      "id": 3,
+      "title": "Review deal",
+      "description": "Manager review",
+      "dueDate": "2026-02-20",
+      "priority": "LOW",
+      "status": "DONE",
+      "assignedTo": 2
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "customerId": 1,
+      "amount": 50000,
+      "status": "WON",
+      "date": "2026-02-01",
+      "assignedTo": 3
+    },
+    {
+      "id": 2,
+      "customerId": 2,
+      "amount": 30000,
+      "status": "NEGOTIATION",
+      "date": "2026-02-05",
+      "assignedTo": 3
+    },
+    {
+      "id": 3,
+      "customerId": 3,
+      "amount": 20000,
+      "status": "LOST",
+      "date": "2026-02-08",
+      "assignedTo": 3
+    },
+    {
+      "id": 4,
+      "customerId": 4,
+      "amount": 60000,
+      "status": "WON",
+      "date": "2026-03-08",
+      "assignedTo": 3
+    },
+    {
+      "id": 5,
+      "customerId": 5,
+      "amount": 20000,
+      "status": "NEGOTIATION",
+      "date": "2026-04-08",
+      "assignedTo": 3
+    }
+  ]
+}

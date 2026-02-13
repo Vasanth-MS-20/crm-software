@@ -1,0 +1,18 @@
+#dashboard{
+    max-height: 100dvh!important;
+    min-height: 100dvh!important;
+
+}
+
+#dashboard .menus li a.active {
+    font-weight: 600;
+}
+
+#dashboard .menus li a.active .icon {
+    color: chartreuse!important;
+}
+
+/* #dashboard #desktop-sidebar li a.active {
+    color: chartreuse!important;
+} */
+
